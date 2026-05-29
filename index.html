@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+  <title>Vatyam Trinadh Koundinya | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <div class="logo">VTK</div>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-container">
+        <div class="hero-text">
+          <p class="hero-kicker">Java & Backend Developer</p>
+          <h1>Building backends that explain themselves.</h1>
+          <p class="hero-subtitle">
+            I’m Vatyam Trinadh Koundinya, a Java & backend developer turning OS and
+            systems concepts into interactive tools—API labs, deadlock simulators,
+            and student portals that feel like production systems.
+          </p>
+          <p class="hero-support">
+            I like projects that make computer science theory click for real people.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn primary">Explore my projects</a>
+            <a
+              href="https://github.com/Trinadh-31"
+              target="_blank"
+              rel="noreferrer"
+              class="btn secondary"
+            >
+              View GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="terminal">
+            <div class="terminal-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">system.log</span>
+            </div>
+            <div class="terminal-body" id="terminal-log">
+              <p>[INFO] Bootstrapping API lab...</p>
+              <p>[OK] Deadlock simulator ready.</p>
+              <p>[INFO] Tracking internship pipeline...</p>
+            </div>
+          </div>
+
+          <div class="graph-card">
+            <h3>Deadlock state</h3>
+            <div class="graph">
+              <div class="graph-node process">P1</div>
+              <div class="graph-node process">P2</div>
+              <div class="graph-node resource">R1</div>
+              <div class="graph-node resource">R2</div>
+              <div class="graph-line line1"></div>
+              <div class="graph-line line2"></div>
+            </div>
+            <p class="graph-caption">
+              Visualizing safe vs unsafe resource allocations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">
+          A selection of systems-focused projects that bring APIs, OS concepts, and real workflows to life.
+        </p>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-status">
+              <span class="status-dot status-ok"></span>
+              <span>API Tool · Healthy</span>
+            </div>
+            <h3>Advanced API Testing & Monitoring Tool</h3>
+            <p class="project-tagline">Your personal API lab in the browser.</p>
+            <p class="project-description">
+              A web-based tool for defining, running, and monitoring API requests visually.
+              It helps developers validate endpoints, debug issues faster, and keep an eye on API health
+              from one place.
+            </p>
+            <ul class="project-tech">
+              <li>Java</li>
+              <li>JSON</li>
+              <li>REST APIs</li>
+              <li>JavaScript</li>
+              <li>Vercel</li>
+            </ul>
+            <ul class="project-highlights">
+              <li>Structured collections of API requests for repeatable testing</li>
+              <li>Response logging with status codes and timing</li>
+              <li>Simple monitoring-style view of endpoints for demos and debugging</li>
+            </ul>
+            <p class="project-learned">
+              <strong>What I learned:</strong>
+              Designing testable APIs, thinking about latency and reliability, and building UIs that
+              help developers debug instead of getting in their way.
+            </p>
+            <a
+              href="https://cis-project-2.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              class="project-link"
+            >
+              View live
+            </a>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-status">
+              <span class="status-dot status-warn"></span>
+              <span>Simulator · Experimental</span>
+            </div>
+            <h3>Deadlock Simulator</h3>
+            <p class="project-tagline">Deadlocks, but visual and interactive.</p>
+            <p class="project-description">
+              A simulation and prediction tool that models process–resource allocation,
+              detects deadlocks, and forecasts unsafe resource requests using simulation-based analysis.
+              It brings OS concepts like the Banker’s algorithm and resource allocation graphs into an
+              interactive environment.
+            </p>
+            <ul class="project-tech">
+              <li>Java</li>
+              <li>JSON</li>
+              <li>OS concepts</li>
+            </ul>
+            <ul class="project-highlights">
+              <li>Simulates process–resource allocation over time</li>
+              <li>Detects deadlocks and highlights involved processes and resources</li>
+              <li>Predicts unsafe requests to show transitions from safe to unsafe states</li>
+              <li>Designed to be extended with Linux process monitoring in a virtualized environment</li>
+            </ul>
+            <p class="project-learned">
+              <strong>What I learned:</strong>
+              Understanding safe vs unsafe states beyond exam definitions and turning theoretical OS problems
+              into concrete, teachable tools.
+            </p>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-status">
+              <span class="status-dot status-ok"></span>
+              <span>Portal · In progress</span>
+            </div>
+            <h3>Student Internship Portal & Placement Tracker</h3>
+            <p class="project-tagline">One place for every application and offer.</p>
+            <p class="project-description">
+              A web-based portal that helps students track internships, placements,
+              and application statuses in one place. It keeps profiles, applications, and outcomes organized
+              and easy to follow.
+            </p>
+            <ul class="project-tech">
+              <li>Java</li>
+              <li>JSON</li>
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <ul class="project-highlights">
+              <li>Student profile management (skills, resume links, contact info)</li>
+              <li>Internship and placement listing with filters (company, role, status)</li>
+              <li>Application pipeline tracking (Applied, Shortlisted, Interviewing, Selected, Rejected)</li>
+              <li>Basic analytics like number of applications, offers, and conversion rates</li>
+            </ul>
+            <p class="project-learned">
+              <strong>What I learned:</strong>
+              Modeling real-world workflows, designing REST-style CRUD APIs, and focusing on clarity
+              for non-technical users like students and placement cells.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-subtitle">
+          A stack focused on Java backends, APIs, and systems concepts.
+        </p>
+
+        <div class="skills-grid">
+          <div class="skills-group">
+            <h3>Languages</h3>
+            <div class="pill-row">
+              <span class="pill">Java</span>
+              <span class="pill">SQL</span>
+              <span class="pill">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3>Frameworks & Libraries</h3>
+            <div class="pill-row">
+              <span class="pill">Spring / Spring Boot</span>
+              <span class="pill">JUnit & Testing</span>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3>Tools & Platforms</h3>
+            <div class="pill-row">
+              <span class="pill">Git & GitHub</span>
+              <span class="pill">Maven</span>
+              <span class="pill">Postman / REST clients</span>
+              <span class="pill">Vercel</span>
+            </div>
+          </div>
+
+          <div class="skills-group">
+            <h3>Conceptual Strengths</h3>
+            <div class="pill-row">
+              <span class="pill">API design & testing</span>
+              <span class="pill">Concurrency & deadlocks</span>
+              <span class="pill">OS concepts</span>
+              <span class="pill">Backend system design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container about-container">
+        <div class="about-text">
+          <h2 class="section-title">About</h2>
+          <p>
+            I’m a computer science student and backend developer who loves working close to the
+            “guts” of systems—APIs, concurrency, deadlocks, and process scheduling. Instead of
+            keeping these ideas on paper, I turn them into tools that people can actually use.
+          </p>
+          <p>
+            Recently, I’ve built an Advanced API Testing & Monitoring Tool, a Deadlock Simulator,
+            and a Student Internship Portal & Placement Tracker. These projects pushed me to think
+            about reliability, safe vs unsafe states, and real workflows that students and developers
+            actually care about. I enjoy the balance between solid engineering and clear, approachable
+            UX so that even complex systems feel understandable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">
+          If you’re into reliable backends, OS concepts, or just good systems conversations,
+          I’d love to connect.
+        </p>
+        <ul class="contact-list">
+          <li>
+            <strong>Email:</strong>
+            <a href="mailto:trinadhkvatyam@gmail.com">trinadhkvatyam@gmail.com</a>
+          </li>
+          <li>
+            <strong>GitHub:</strong>
+            <a
+              href="https://github.com/Trinadh-31"
+              target="_blank"
+              rel="noreferrer"
+            >
+              github.com/Trinadh-31
+            </a>
+          </li>
+          <li>
+            <strong>LinkedIn:</strong>
+            <a
+              href="https://www.linkedin.com/in/vatyam-trinadh-koundinya-827387320/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Vatyam Trinadh Koundinya
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Vatyam Trinadh Koundinya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
